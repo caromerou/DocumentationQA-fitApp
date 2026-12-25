@@ -33,10 +33,12 @@ A continuación se detalla el contenido de los archivos y carpetas organizados e
 | Carpeta / Directorio | Descripción del Contenido |
 | :--- | :--- |
 | **`Automation (propuesta)`** ⚠️ | Carpeta que contiene archivos preliminares de automatización. **Nota importante:** Actualmente es solo una propuesta conceptual y **no es funcional** dentro de la fase actual del prototipo. |
+| **`EVIDENCIAS`** | Contiene las **evidencias de ejecución** por módulo (`EVID_01` a `EVID_06`) y las **pruebas de regresión / Smoke Test** que respaldan el funcionamiento de los flujos críticos de la aplicación. |
 | **`Historias_Usuario`** | Contiene la especificación detallada de las Historias de Usuario bajo el marco Scrum (como la *HU-01: Registrar una cuenta* y la *HU-02: Activar la cuenta después del registro*), incluyendo criterios de aceptación, campos de entrada/salida y control de cambios. |
 | **`Manual_Usuario`** | Documentación de la guía de usuario final que explica paso a paso la navegación y consulta de los módulos de actividad física dentro de la aplicación. |
 | **`Plan_Pruebas`** | Matriz y plan completo de pruebas de software (*Plan_de_Pruebas_FIT_APP_Completo_v5.xlsx*) para la verificación de requerimientos funcionales, flujos de navegación (como el Home/Landing Page y autenticación), mensajes del Anexo 5 y control de calidad. |
 | **`Plantillas_Evidencia&Bugs`** | Formatos y plantillas estandarizadas para el registro de evidencias de ejecución de pruebas y el reporte de defectos/bugs detectados durante la evaluación del prototipo. |
+| **`REPORTES`** | Reúne los **reportes de hallazgos (`HAL-01` a `HAL-15`) y métricas de calidad del proyecto**, junto con la matriz de trazabilidad, el acta de cierre, el seguimiento de correcciones (retest) y los demás documentos de soporte ejecutivo. |
 
 ---
 
@@ -53,4 +55,11 @@ Para respaldar formalmente el proceso de pruebas, garantizar la trazabilidad del
 | **Log de Evidencias de Ejecución** | Para respaldar de forma verificable que cada escenario del plan fue realmente ejecutado. | Permite registrar el estado (`Pass`, `Fail`, `Blocked`, `Not Run`), fecha, responsable, captura de pantalla y respuesta HTTP por caso. |
 | **Set de Datos de Prueba** | Para que cualquier integrante del equipo pueda reproducir las pruebas sin improvisar datos. | Documenta las cuentas de prueba, valores límite/inválidos y combinaciones de historial que activan los niveles `NIVEL_1` a `NIVEL_4`. |
 | **Checklist de Smoke Test** | Para evitar ejecutar los 83 casos en cada cambio menor o nuevo despliegue. | Reúne los **15 casos críticos** esenciales para validar rápidamente que el sistema siga operando tras una actualización o corrección. |
-| **Bug Tracker y Ciclo de Retest** | Para controlar el ciclo de vida de los defectos una vez el equipo de desarrollo inicie las correcciones. | Da seguimiento a cada hallazgo (`HAL-01` a `HAL-15`) con responsable asignado, fecha de corrección
+| **Bug Tracker y Ciclo de Retest** | Para controlar el ciclo de vida de los defectos una vez el equipo de desarrollo inicie las correcciones. | Da seguimiento a cada hallazgo (`HAL-01` a `HAL-15`) con responsable asignado, fecha de corrección, versión/commit, resultado de retest y estado final. |
+
+---
+
+## 🛠️ Marco Tecnológico y Metodología
+* **Arquitectura:** Arquitectura de tres capas (Presentación, Lógica/Negocio y Acceso a Datos).
+* **Metodología de Desarrollo:** Enfoque ágil basado en Scrum (Product Backlog y Sprints).
+* **Evaluación de Calidad:** Adaptación de la escala MARS y criterios del estándar ISO/IEC 25010:2023 (adecuación funcional y mantenibilidad).
